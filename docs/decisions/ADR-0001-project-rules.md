@@ -16,9 +16,8 @@ We maintain a monorepo integrating 3DFin (GPL) and dendromatics and will extend 
   - Windows‑compatible commands for environment and scripts.
 - Licensing:
   - Preserve upstream GPL notices on existing and derivative files.
-  - Proprietary header may be applied only to new, non‑derivative modules. When unsure, keep GPL.
+  - Do not add proprietary license headers. New modules align with repository licensing; upstream notices must remain intact.
 
 ## Consequences
 - Clear expectations for contributors and automations.
 - Compatibility with upstream while enabling PlotSafe‑specific extensions.
-

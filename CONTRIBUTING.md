@@ -52,11 +52,10 @@ This document defines how we work in this LiDAR PlotSafe fork based on 3DFin/den
 
 ## Licensing
 - Preserve upstream GPL licenses on existing and derivative files.
-- Proprietary header “© 2025 LiDAR PlotSafe Project. All rights reserved.” may be added only to new, non-derivative files explicitly authored here.
+- Do not add proprietary license headers. New modules must respect the repository’s licensing, and upstream notices must not be altered or removed.
 
 ## CI (recommended)
 - Lint + unit tests on PRs; optional smoke pipeline on small sample.
 
 ## Prompting (AI assistance)
 - Include context (section number from the documentation), intended functionality, and example I/O in prompts.
-

@@ -39,12 +39,10 @@ Architecture & Extensibility
   - New features in a dedicated Python namespace (e.g., three_d_fin/features or dendromatics/features) with clear I/O contracts.
 
 Licensing (IMPORTANT)
-- Upstream code (3DFin, dendromatics, CSF, pgeof) is GPL‑3.0 or similar. We must preserve upstream licenses on existing files and derivative modifications.
-- Proprietary header “© 2025 LiDAR PlotSafe Project. All rights reserved.” may be added to NEW, non‑derivative files that are clearly separated. If a new file is a modification/derivative of GPL code, it remains GPL and must not be relabeled as proprietary.
-- When in doubt, ask before adding headers. Do not remove or alter upstream license notices.
+- Upstream code (3DFin, dendromatics, CSF, pgeof) is GPL‑3.0 or similar. Preserve upstream licenses on existing files and derivative modifications.
+- Do not add proprietary license headers. When creating new modules, align with repository licensing and do not alter or remove upstream notices.
 
 Agent Responsibilities
 - Respect contracts: function signatures, types, and return values are part of the public API within each module.
 - Document prompts: When asking for AI assistance, include brief context (section number, intended functionality) plus example input/output.
 - Keep changes minimal and focused. Avoid unrelated refactors in feature PRs.
-
