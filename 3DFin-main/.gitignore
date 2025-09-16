@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+pyinstaller/build/
+pyinstaller/dist/
+
+# Qt generated (dev)
+src/three_d_fin/gui/main_window.py
+src/three_d_fin/gui/expert_dlg.py
+src/three_d_fin/gui/gui_ressources.py
+

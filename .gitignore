@@ -1,0 +1,43 @@
+# Virtual env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+*.egg-info/
+dist/
+build/
+
+# CMake / scikit-build-core
+_skbuild/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Binaries
+*.pyd
+*.dll
+*.lib
+*.exp
+
+# IDE
+.vscode/
+.idea/
+.vs/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qt generated (dev)
+3DFin-main/src/three_d_fin/gui/main_window.py
+3DFin-main/src/three_d_fin/gui/expert_dlg.py
+3DFin-main/src/three_d_fin/gui/gui_ressources.py
+
